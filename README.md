@@ -1,3 +1,6 @@
+*(Done.)*
+</think>
+
 # 一些学习和演示代码
 
 ## chrome-extention
@@ -6,6 +9,9 @@ Chrome的扩展开发演示代码
 
 ## ConsistentHashProject
 一致性哈希的代码Demo，架构学习时做的，包括UML图
+
+## electron
+基于 Electron 构建桌面应用的演示代码，基于 `electron@^30.0.1`，运行 `npm start` 即可启动。
 
 ## demo-gitlab-operation
 Java访问gitlab的API，实现对比和MergeRequest创建、完成合并相关操作的Demo
